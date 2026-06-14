@@ -117,7 +117,7 @@ if uploaded_file:
             image_path
         )
 
-        heatmap_path = generate_heatmap(
+        heatmap_image = generate_heatmap(
             image_path
         )
 
@@ -192,10 +192,6 @@ if uploaded_file:
 
     st.subheader(
         "🔥 Grad-CAM Explainability"
-    )
-
-    heatmap_image = Image.open(
-        heatmap_path
     )
 
     heatmap_image = heatmap_image.resize(

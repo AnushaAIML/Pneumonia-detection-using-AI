@@ -105,8 +105,7 @@ class GradCAM:
 
 
 def generate_heatmap(
-    image_path,
-    output_path="outputs/heatmap.jpg"
+    image_path
 ):
 
     model = build_model()
@@ -161,9 +160,11 @@ def generate_heatmap(
         0
     )
 
-    cv2.imwrite(
-        output_path,
-        overlay
+    overlay = cv2.cvtColor(
+        overlay,
+        cv2.COLOR_BGR2RGB
     )
 
-    return output_path
+    return Image.fromarray(
+        overlay
+    )
