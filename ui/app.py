@@ -161,44 +161,45 @@ if uploaded_file:
         st.divider()
 
         st.subheader(
-    "Model Performance"
-)
+            "Model Performance"
+        )
 
-metric_col1, metric_col2 = st.columns(2)
+        metric_col1, metric_col2 = st.columns(2)
 
-with metric_col1:
+        with metric_col1:
 
-    st.metric(
-        "Test Accuracy",
-        "85.26%"
-    )
+            st.metric(
+                "Test Accuracy",
+                "85.26%"
+            )
 
-    st.metric(
-        "Precision",
-        "81.17%"
-    )
+            st.metric(
+                "Precision",
+                "81.17%"
+            )
 
-with metric_col2:
+        with metric_col2:
 
-    st.metric(
-        "Recall",
-        "99.49%"
-    )
+            st.metric(
+                "Recall",
+                "99.49%"
+            )
 
-    st.metric(
-        "F1 Score",
-        "89.40%"
-    )
+            st.metric(
+                "F1 Score",
+                "89.40%"
+            )
 
-st.info(
-    """
+        st.info(
+            """
 Model: ResNet18
 
 Dataset: Chest X-Ray Pneumonia Dataset
 
 Classes: NORMAL, PNEUMONIA
 """
-)
+        )
+
     st.divider()
 
     # ------------------------------------------
